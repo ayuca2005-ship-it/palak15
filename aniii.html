@@ -1,0 +1,84 @@
+!DOCTYPE html>
+<html>
+<head>
+  <title>Message</title>
+  <style>
+    body {
+      background: black;
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+h1 {
+   position: absolute;
+   color: white;
+   font-size: 3em;
+   font-family: "Courier New", monospace;
+   animation: bounce 12s infinite linear, glow 2s infinite alternate;
+   white-space: nowrap;
+    }
+ @keyframes bounce {
+   0%   { top: 5%; left: 5%; }
+   25%  { top: 5%; left: 80%; }
+   50%  { top: 80%; left: 80%; }
+   75%  { top: 80%; left: 5%; }
+   100% { top: 5%; left: 5%; }
+    }
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff0040, 0 0 20px #ff0040; }
+    to   { text-shadow: 0 0 20px #ff99cc, 0 0 40px #ff0040; }
+    }
+.heart {
+      position: absolute;
+      color: red;
+      font-size: 20px;
+      animation: floatUp 6s infinite ease-in;
+      opacity: 0.8;
+    }
+@keyframes floatUp {
+      0%   { transform: translateY(100vh) scale(0.5); opacity: 0; }
+      30%  { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+ .music-embed{
+  position:absolute;
+  bottom:10px;
+  right:10px;
+  width:300px;
+  height:170px;
+  opacity:0.8;
+ }
+ </style>
+</head>
+<body>
+  <h1>I Love You Ankit ❤
+you are my favrite person</h1>
+  
+  <iframe class="music-embed"
+src="https://www.youtube.com/embed/vUvd0xR62js?controls=1"
+    frameborder="0" allow="encrypted-media">
+  </iframe>
+  <script>
+    for (let i = 0; i < 30; i++) {
+      let heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (4 + Math.random() * 6) + "s";
+      heart.style.fontSize = (15 + Math.random() * 20) + "px";
+      document.body.appendChild(heart);
+    }
+// play song
+    function playSong() {
+      const audio = new Audio("https://pagalsong.in/uploads/systemuploads/mp3/Ek%20Villain/Hamdard%20-%20Ek%20Villain%20128%20Kbps.mp3");
+      audio.play();
+    }
+  </script>
+</body>
+</html>
+  </script>
+</body>
+</html>
+
+
